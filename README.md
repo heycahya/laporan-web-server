@@ -6,11 +6,11 @@ Kerangka dokumentasi, riset literatur ilmiah, inventaris bukti teknis, dan penyu
 
 ## Status Proyek Saat Ini
 
-- **Tahap Aktif:** **Tahap Persiapan Selesai — Siap Memulai Penulisan Laporan & Pengumpulan Bukti Teknis** *(seluruh aturan `.agent/*.md` aktif)*
-- **Standar Sitasi:** APA 7th Edition *(kompatibel Mendeley; verifikasi substansi langsung terhadap PDF asli)*
-- **Status Konteks Teknis:** **Belum ada bukti teknis (`0` file pada `evidence/`)** — seluruh item `CTX-01`–`12`, `SEC-01`–`12`, `TST-01`–`03`, dan `GAP-02`–`08` berstatus **`Perlu konfirmasi`** di `docs/01-konteks-dan-verifikasi.md`
+- **Tahap Aktif:** **Draf Lengkap Selesai & Teraudit (`DEC-014`) — Seluruh Bagian (`Bagian Depan`, `BAB I`–`BAB III`, `Daftar Pustaka`, dan `Lampiran`) Selesai Disusun & Lolos Audit Mutu; Menunggu Tinjauan Akhir Pengguna**
+- **Standar Sitasi:** APA 7th Edition *(kompatibel Mendeley; 4/4 referensi tersinkron 100% dan diverifikasi langsung terhadap PDF asli)*
+- **Status Konteks Teknis:** **`0` berkas tersimpan pada `evidence/`** — seluruh hasil pemeriksaan output terminal `EV-001`–`EV-011` beserta data pelengkap dicatat pada `docs/01-konteks-dan-verifikasi.md` dan `docs/03-inventaris-bukti.md` berstatus **`Catatan verifikasi melalui percakapan`** (data yang belum diperoleh serta pengujian aktif yang belum dilakukan ditandai eksplisit sebagai **`Perlu konfirmasi`** / belum dibuktikan)
 - **Riset Jurnal (`journal/`):** **4 jurnal *peer-reviewed* *Open Access* (`REF-001` s.d. `REF-004`)** telah diunduh (`journal/pdf/`), dibuatkan metadata `.bib` (`journal/metadata/`), dan diulas (`journal/literature-review.md`)
-- **Penulisan Draf Laporan (`drafts/laporan.md`):** **Kerangka Kosong (`0` bagian tertulis)** — mencakup Bagian Depan (`Cover`, `Kata Pengantar`, `Daftar Isi`), BAB I–III (`2.5` ringkas), dan Bagian Akhir mengikuti `DEC-007` s.d. `DEC-010`
+- **Penulisan Draf Laporan (`drafts/laporan.md`):** **Selesai (Draf Lengkap Teraudit `DEC-014`)** — mencakup seluruh struktur terkunci (`Bagian Depan`, `1.1`–`1.5.3`, `2.1`–`2.5`, `3.1`–`3.2`, `Daftar Pustaka`, dan `Lampiran`), dilengkapi 13 tabel, 15 placeholder gambar, serta lolos audit `DEC-009` dan `DEC-010`
 
 ---
 
@@ -74,11 +74,11 @@ Kerangka dokumentasi, riset literatur ilmiah, inventaris bukti teknis, dan penyu
 
 | Bagian | Cakupan | Status |
 | :--- | :--- | :---: |
-| Persiapan Kerangka & Aturan `.md` | 4 pilar direktori, pedoman `.agent/` (`DEC-001`–`DEC-010`) | Selesai |
-| Inventarisasi Bukti Teknis | `evidence/` & `docs/03-inventaris-bukti.md` | Belum dimulai (`0` berkas) |
+| Persiapan Kerangka & Aturan `.md` | 4 pilar direktori, pedoman `.agent/` (`DEC-001`–`DEC-014`) | Selesai |
+| Inventarisasi Bukti Teknis | `docs/03-inventaris-bukti.md` (`EV-001`–`EV-011` + pelengkap via percakapan; `0` file di `evidence/`) | Selesai (`Catatan verifikasi melalui percakapan`) |
 | Riset Jurnal & Metadata Mendeley | `journal/` (`REF-001` s.d. `REF-004`: PDF, `.bib`, APA 7th, & ulasan) | Selesai |
-| **BAGIAN DEPAN** | Cover, Kata Pengantar, Daftar Isi | Belum dimulai |
-| **BAB I PENDAHULUAN** | `1.1` – `1.5.3` | Belum dimulai |
-| **BAB II PEMBAHASAN** | `2.1` – `2.5` *(2.5 ringkas)* | Belum dimulai |
-| **BAB III PENUTUP** | `3.1` – `3.2` | Belum dimulai |
-| **BAGIAN AKHIR** | Daftar Pustaka & Lampiran | Belum dimulai |
+| **BAGIAN DEPAN** | Cover, Kata Pengantar, Daftar Isi | Selesai (Draf Teraudit `DEC-014`) |
+| **BAB I PENDAHULUAN** | `1.1` – `1.5.3` | Selesai (Draf Teraudit `DEC-014`) |
+| **BAB II PEMBAHASAN** | `2.1` – `2.5` *(2.5 ringkas)* | Selesai (Draf Teraudit `DEC-014`) |
+| **BAB III PENUTUP** | `3.1` – `3.2` | Selesai (Draf Teraudit `DEC-014`) |
+| **BAGIAN AKHIR** | Daftar Pustaka & Lampiran (`A`–`C`) | Selesai (Draf Teraudit `DEC-014`) |
