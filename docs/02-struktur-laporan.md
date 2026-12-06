@@ -12,6 +12,7 @@
 - Cover (Halaman Sampul)
 - Kata Pengantar
 - Daftar Isi
+- Daftar Gambar
 
 ### BAB I PENDAHULUAN
 

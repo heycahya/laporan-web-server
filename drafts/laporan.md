@@ -21,7 +21,7 @@ LAPORAN PROYEK MATA KULIAH SISTEM OPERASI
 
 IMPLEMENTASI & SECURING WEB SERVER PADA LINGKUNGAN VIRTUAL
 
-[PLACEHOLDER LOGO KAMPUS: Sisipkan logo resmi Universitas Bina Sarana Informatika saat pemformatan akhir di dokumen Word]
+![Logo Universitas Bina Sarana Informatika](../evidence/assets/logo-ubsi.png)
 
 Disusun Oleh:
 
@@ -54,7 +54,7 @@ Penyusunan laporan ini tidak terlepas dari bimbingan, dukungan, dan kerja sama b
 
 Penulis menyadari bahwa laporan ini masih memiliki keterbatasan dalam cakupan pengujian maupun penyusunan teknis. Oleh karena itu, kritik dan saran yang membangun sangat diharapkan demi penyempurnaan di masa mendatang. Semoga laporan ini dapat memberikan manfaat sebagai bahan pembelajaran mengenai administrasi dan pengamanan web server berbasis Linux.
 
-Karawang, 2026
+Karawang, Desember 2026
 
 Penulis
 
@@ -65,6 +65,7 @@ Nomor halaman disesuaikan secara otomatis pada saat pemformatan akhir dokumen.
 Cover
 Kata Pengantar
 Daftar Isi
+Daftar Gambar
 
 BAB I PENDAHULUAN
 1.1 Latar Belakang Masalah
@@ -110,6 +111,26 @@ BAB III PENUTUP
 BAGIAN AKHIR
 Daftar Pustaka
 Lampiran
+
+### Daftar Gambar
+
+Nomor halaman disesuaikan secara otomatis pada saat pemformatan akhir dokumen.
+
+Gambar 1.1 Spesifikasi Perangkat Keras Mesin Host pada Terminal Linux Mint
+Gambar 1.2 Konfigurasi Sumber Daya Mesin Virtual Ubuntu-Server-Web pada Oracle VirtualBox (Memori, Prosesor, dan Penyimpanan VDI)
+Gambar 1.3 Pengaturan Adapter NAT dan Aturan Port Forwarding pada Oracle VirtualBox
+Gambar 2.1 Diagram Arsitektur Berlapis dan Topologi Jaringan Virtual Web Server
+Gambar 2.2 Diagram Alur Pemrosesan Permintaan Layanan Web dan Administrasi Jarak Jauh
+Gambar 2.3 Verifikasi Alamat IP Mesin Virtual Guest dan Pemetaan Domain Lokal pada Host
+Gambar 2.4 Status Layanan Apache2, Modul Aktif, dan Validasi Konfigurasi pada Ubuntu Server
+Gambar 2.5 Verifikasi Pengalihan Permanen HTTP ke HTTPS pada Layanan Apache
+Gambar 2.6 Status Layanan MariaDB dan Pemeriksaan Lingkungan PHP pada Ubuntu Server
+Gambar 2.7 Tampilan Antarmuka Halaman Login Aplikasi Web pada Peramban Brave
+Gambar 2.8 Hasil Pemeriksaan Konfigurasi Efektif OpenSSH pada Ubuntu Server
+Gambar 2.9 Status Firewall UFW dan Daftar Port Listening pada Ubuntu Server
+Gambar 2.10 Status Jail sshd dan apache-auth pada Layanan Fail2ban
+Gambar 2.11 Hasil Verifikasi Negosiasi TLS, Sertifikat, dan HTTP Security Headers
+Gambar 2.12 Ringkasan Output Verifikasi Layanan dan Keamanan pada Mesin Virtual
 
 ## BAB I PENDAHULUAN
 
@@ -221,9 +242,9 @@ Tabel 1.3 Daftar Perangkat Lunak yang Digunakan
 | Administrasi Jarak Jauh | OpenSSH | 9.6p1 Ubuntu-3ubuntu13.20 | Menyediakan akses terminal terenkripsi untuk administrasi server |
 | Pustaka Kriptografi | OpenSSL | 3.0.13 | Mendukung implementasi protokol TLS dan pengujian negosiasi sertifikat HTTPS |
 | Klien Pengujian CLI Host | curl | 8.5.0 | Menguji respons HTTP dan pengalihan menuju HTTPS dari mesin host |
-| Peramban Web Host | Brave | Perlu konfirmasi (nomor versi) | Membuka tampilan antarmuka halaman login aplikasi web pada mesin host |
+| Peramban Web Host | Brave | Terpasang pada host | Membuka tampilan antarmuka halaman login aplikasi web pada mesin host |
 
-Seluruh perangkat lunak pada Tabel 1.3 merupakan versi yang tercatat dari hasil pemeriksaan terminal dan tangkapan layar pada mesin host serta mesin virtual Ubuntu-Server-Web. Integrasi PHP pada Apache dijalankan menggunakan mod_php, bukan PHP-FPM, sementara nomor versi PHP 8.3.6 dicatat dari keluaran PHP CLI sehingga nilai konfigurasi PHP CLI tidak dapat diasumsikan identik dengan runtime Apache. Di sisi klien host, versi curl 8.5.0 dan penggunaan peramban Brave telah terkonfirmasi, sedangkan nomor versi peramban Brave belum diperoleh sehingga tetap ditandai sebagai Perlu konfirmasi.
+Seluruh perangkat lunak pada Tabel 1.3 merupakan daftar yang tercatat dari hasil pemeriksaan terminal dan tangkapan layar pada mesin host serta mesin virtual Ubuntu-Server-Web. Integrasi PHP pada Apache dijalankan menggunakan mod_php, bukan PHP-FPM, sementara nomor versi PHP 8.3.6 dicatat dari keluaran PHP CLI sehingga nilai konfigurasi PHP CLI tidak dapat diasumsikan identik dengan runtime Apache. Di sisi klien host, curl 8.5.0 dan peramban Brave digunakan untuk pengujian respons HTTP/HTTPS serta akses awal halaman login.
 
 #### 1.5.3 Gambaran Lingkungan Implementasi
 
@@ -587,7 +608,7 @@ Berdasarkan evaluasi konfigurasi serta batasan pengujian yang ditemukan selama p
 1. Menetapkan host IP binding pada aturan NAT port forwarding SSH VirtualBox (port host 2222) secara eksplisit ke 127.0.0.1 agar pembatasan akses dari sisi mesin host setara dengan aturan HTTP dan HTTPS, bukan hanya mengandalkan penyaringan sumber IPv4 10.0.2.2 pada UFW di dalam guest.
 2. Melaksanakan pengujian aktif dan audit lanjutan untuk melengkapi verifikasi konfigurasi yang sudah ada, meliputi uji login, logout, CRUD, dan aksesibilitas melalui peramban web, negative access test RBAC tiap peran, uji aktif CSRF dan rate limiting melalui percobaan login gagal berulang, simulasi ban aktif Fail2ban, negative SSH login, negative firewall test, negative database grant test terhadap webapp@localhost (termasuk penolakan UPDATE dan DELETE pada audit_logs), audit menyeluruh konfigurasi TLS Apache dan kode sumber aplikasi, pengujian runtime SAPI Apache untuk seluruh direktif 99-hardening.ini, serta pengujian akses dari perangkat atau jaringan eksternal.
 3. Menyesuaikan konfigurasi ke standar produksi apabila layanan dipublikasikan di luar lingkungan laboratorium, antara lain memperpanjang durasi Strict-Transport-Security menjadi minimal satu tahun, mengganti sertifikat self-issued dengan sertifikat dari otoritas sertifikat terpercaya, serta mempersempit hak sudo akun cahya dari (ALL : ALL) ALL ke daftar perintah administratif yang diperlukan saja.
-4. Melengkapi data inventaris yang masih berstatus Perlu konfirmasi (nomor versi peramban Brave serta penggunaan ruang partisi EFI host apabila diperlukan) dan menyisipkan logo resmi kampus pada halaman sampul saat pemformatan akhir dokumen Word.
+4. Mempertahankan sinkronisasi dokumentasi teknis dan bukti tangkapan layar apabila dilakukan pembaruan konfigurasi server, penambahan pengujian aktif, maupun pembaruan lingkungan perangkat keras di masa mendatang.
 
 ## BAGIAN AKHIR
 
@@ -636,7 +657,7 @@ Data teknis pada laporan ini bersumber dari gabungan catatan pemeriksaan keluara
 
 | Kategori | Cakupan yang Sudah Didukung Output Pemeriksaan dan Screenshot | Cakupan yang Belum Dibuktikan atau Perlu Konfirmasi |
 | :--- | :--- | :--- |
-| Lingkungan Host dan VM | OS host dan guest (x86-64), CPU host, RAM/swap host dan guest, SSD host WDC PC SN530 (lsblk 238,5 GiB, EFI 512 MB, root sekitar 238 GB) dan root df -h host (EV-018), VDI VirtualBox 25,00 GB (Actual size 6,56 GB, enkripsi disabled, 3 differencing snapshot, EV-019 sampai EV-021), disk guest sda 25 GB / LVM 23 GB / LV root 11,5 GB / root filesystem 12 GB, curl host 8.5.0, peramban Brave (EV-027), IPv4 guest, adapter NAT, serta aturan port forwarding (EV-022, EV-023) | Nomor versi peramban Brave, pemakaian ruang partisi EFI host (tidak ada df -h khusus EFI), serta pengujian akses dari perangkat atau jaringan eksternal |
+| Lingkungan Host dan VM | OS host dan guest (x86-64), CPU host, RAM/swap host dan guest, SSD host WDC PC SN530 (lsblk 238,5 GiB, EFI 512 MB, root sekitar 238 GB) dan root df -h host (EV-018), VDI VirtualBox 25,00 GB (Actual size 6,56 GB, enkripsi disabled, 3 differencing snapshot, EV-019 sampai EV-021), disk guest sda 25 GB / LVM 23 GB / LV root 11,5 GB / root filesystem 12 GB, curl host 8.5.0, peramban Brave (EV-027), IPv4 guest, adapter NAT, serta aturan port forwarding (EV-022, EV-023) | Pemakaian ruang partisi EFI host (tidak ada df -h khusus EFI) serta pengujian akses dari perangkat atau jaringan eksternal |
 | Layanan Web dan Aplikasi | Status apache2/mariadb/ssh/fail2ban active pada saat pemeriksaan (snapshot satu waktu, EV-024, EV-026, EV-030, EV-032), diagram arsitektur dan alur kerja (Gambar 2.1 dan Gambar 2.2), mpm_prefork, mod_php, jalur VHost HTTP/HTTPS, Main DocumentRoot vs DocumentRoot aplikasi, apache2ctl configtest Syntax OK, izin direktori web, 7 berkas PHP ditemukan oleh find di public (EV-032), tampilan halaman login pada Brave (EV-027), serta metadata INFORMATION_SCHEMA 3 tabel webserver_db | Kestabilan layanan jangka panjang, pengujian browser lengkap (login, logout, CRUD, aksesibilitas), audit seluruh konfigurasi Apache dan kode sumber aplikasi, serta bukti bahwa seluruh endpoint aplikasi telah diinventarisasi lengkap |
 | Keamanan dan Pengujian Aktif | Pengalihan HTTP=301 (EV-025) dan HTTPS 303, negosiasi openssl s_client (TLS 1.3, TLS_AES_256_GCM_SHA384, Verification: OK, EV-031), curl tanpa -k, seluruh header keamanan HTTP dan cookie __Host-PHPSESSID=[REDACTED] (EV-031), UFW IPv4/IPv6 dan listening ports (EV-029), sshd -T (EV-028), Fail2ban current/total failed dan banned 0 (EV-030), 99-hardening.ini (root:root, 644, EV-032), 60-hardening.cnf, dan TABLE_PRIVILEGES webapp@localhost (EV-032) | Audit seluruh konfigurasi TLS Apache, negative access test RBAC, uji aktif CSRF, uji rate limiting melalui percobaan login gagal berulang, simulasi ban aktif Fail2ban, negative SSH login, negative database grant test, negative firewall test, pengujian runtime seluruh direktif PHP melalui permintaan Apache, serta pengujian audit logging end-to-end |
 
