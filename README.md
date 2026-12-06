@@ -6,11 +6,11 @@ Kerangka dokumentasi, riset literatur ilmiah, inventaris bukti teknis, dan penyu
 
 ## Status Proyek Saat Ini
 
-- **Tahap Aktif:** **Draf Lengkap Selesai & Teraudit (`DEC-014`) — Seluruh Bagian (`Bagian Depan`, `BAB I`–`BAB III`, `Daftar Pustaka`, dan `Lampiran`) Selesai Disusun & Lolos Audit Mutu; Menunggu Tinjauan Akhir Pengguna**
+- **Tahap Aktif:** **Seluruh 15 Gambar & Diagram Laporan Lengkap (`DEC-017`) — 15 Screenshot Primer (`evidence/screenshots/`) + 2 Diagram Rancangan (`evidence/diagrams/`) Terintegrasi Penuh; Siap Ekspor `.docx` & Commit/Push**
 - **Standar Sitasi:** APA 7th Edition *(kompatibel Mendeley; 4/4 referensi tersinkron 100% dan diverifikasi langsung terhadap PDF asli)*
-- **Status Konteks Teknis:** **`0` berkas tersimpan pada `evidence/`** — seluruh hasil pemeriksaan output terminal `EV-001`–`EV-011` beserta data pelengkap dicatat pada `docs/01-konteks-dan-verifikasi.md` dan `docs/03-inventaris-bukti.md` berstatus **`Catatan verifikasi melalui percakapan`** (data yang belum diperoleh serta pengujian aktif yang belum dilakukan ditandai eksplisit sebagai **`Perlu konfirmasi`** / belum dibuktikan)
+- **Status Konteks Teknis:** **`15` berkas *screenshot* primer tersanitasi tersimpan pada `evidence/screenshots/` (`EV-018`–`EV-032`, status `Terverifikasi`)** ditambah **`2` diagram rancangan (`evidence/diagrams/` untuk `Gambar 2.1`–`2.2`)**, melengkapi catatan pemeriksaan terminal `EV-001`–`EV-017` (`Catatan verifikasi melalui percakapan`); seluruh pengujian aktif yang belum dijalankan tetap ditandai eksplisit sebagai **`Perlu konfirmasi`** / belum dibuktikan
 - **Riset Jurnal (`journal/`):** **4 jurnal *peer-reviewed* *Open Access* (`REF-001` s.d. `REF-004`)** telah diunduh (`journal/pdf/`), dibuatkan metadata `.bib` (`journal/metadata/`), dan diulas (`journal/literature-review.md`)
-- **Penulisan Draf Laporan (`drafts/laporan.md`):** **Selesai (Draf Lengkap Teraudit `DEC-014`)** — mencakup seluruh struktur terkunci (`Bagian Depan`, `1.1`–`1.5.3`, `2.1`–`2.5`, `3.1`–`3.2`, `Daftar Pustaka`, dan `Lampiran`), dilengkapi 13 tabel, 15 placeholder gambar, serta lolos audit `DEC-009` dan `DEC-010`
+- **Penulisan Draf Laporan (`drafts/laporan.md`):** **Draf Lengkap Visual Penuh (`DEC-017`)** — mencakup seluruh struktur terkunci (`Bagian Depan`, `1.1`–`1.5.3`, `2.1`–`2.5`, `3.1`–`3.2`, `Daftar Pustaka`, dan `Lampiran`), dilengkapi 14 tabel, seluruh 15 gambar tertaut (`Gambar 1.1`–`1.3` & `2.1`–`2.12`), serta lolos audit `DEC-009` dan `DEC-010`
 
 ---
 
@@ -74,11 +74,11 @@ Kerangka dokumentasi, riset literatur ilmiah, inventaris bukti teknis, dan penyu
 
 | Bagian | Cakupan | Status |
 | :--- | :--- | :---: |
-| Persiapan Kerangka & Aturan `.md` | 4 pilar direktori, pedoman `.agent/` (`DEC-001`–`DEC-014`) | Selesai |
-| Inventarisasi Bukti Teknis | `docs/03-inventaris-bukti.md` (`EV-001`–`EV-011` + pelengkap via percakapan; `0` file di `evidence/`) | Selesai (`Catatan verifikasi melalui percakapan`) |
+| Persiapan Kerangka & Aturan `.md` | 4 pilar direktori, pedoman `.agent/` (`DEC-001`–`DEC-016`) | Selesai |
+| Inventarisasi Bukti Teknis | `docs/03-inventaris-bukti.md` (`EV-001`–`EV-017` percakapan + `15` screenshot `EV-018`–`EV-032` di `evidence/screenshots/`) | Selesai (`Terverifikasi` visual) |
 | Riset Jurnal & Metadata Mendeley | `journal/` (`REF-001` s.d. `REF-004`: PDF, `.bib`, APA 7th, & ulasan) | Selesai |
 | **BAGIAN DEPAN** | Cover, Kata Pengantar, Daftar Isi | Selesai (Draf Teraudit `DEC-014`) |
-| **BAB I PENDAHULUAN** | `1.1` – `1.5.3` | Selesai (Draf Teraudit `DEC-014`) |
-| **BAB II PEMBAHASAN** | `2.1` – `2.5` *(2.5 ringkas)* | Selesai (Draf Teraudit `DEC-014`) |
-| **BAB III PENUTUP** | `3.1` – `3.2` | Selesai (Draf Teraudit `DEC-014`) |
-| **BAGIAN AKHIR** | Daftar Pustaka & Lampiran (`A`–`C`) | Selesai (Draf Teraudit `DEC-014`) |
+| **BAB I PENDAHULUAN** | `1.1` – `1.5.3` | Selesai (Diperbarui `DEC-016`) |
+| **BAB II PEMBAHASAN** | `2.1` – `2.5` *(2.5 ringkas)* | Selesai (Diperbarui `DEC-016`) |
+| **BAB III PENUTUP** | `3.1` – `3.2` | Selesai (Diperbarui `DEC-016`) |
+| **BAGIAN AKHIR** | Daftar Pustaka & Lampiran (`A`–`C`) | Selesai (Diperbarui `DEC-016`) |

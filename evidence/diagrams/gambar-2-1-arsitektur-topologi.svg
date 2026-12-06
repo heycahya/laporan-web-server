@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="760" viewBox="0 0 1120 760">
+  <defs>
+    <style>
+      .sans { font-family: "DejaVu Sans", sans-serif; }
+      .mono { font-family: "DejaVu Sans Mono", monospace; }
+      .title { font-size: 24px; font-weight: 700; fill: #0F172A; }
+      .sub { font-size: 14px; font-weight: 400; fill: #475569; }
+      .zh { font-size: 15.5px; font-weight: 700; fill: #FFFFFF; }
+      .zsub { font-size: 12.5px; font-weight: 400; fill: #E2E8F0; }
+      .badge { font-size: 12.5px; font-weight: 700; fill: #FFFFFF; }
+      .ct { font-size: 15px; font-weight: 700; fill: #0F172A; }
+      .cb { font-size: 13.5px; font-weight: 400; fill: #1E293B; }
+      .cm { font-size: 13px; font-weight: 700; fill: #0F172A; }
+      .leg { font-size: 13px; font-weight: 700; fill: #1E293B; }
+    </style>
+    <filter id="sh" x="-3%" y="-3%" width="106%" height="108%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0F172A" flood-opacity="0.09"/>
+    </filter>
+    <marker id="a-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="a-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="a-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#E11D48"/>
+    </marker>
+    <marker id="a-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+  </defs>
+
+  <!-- White Canvas -->
+  <rect width="1120" height="760" fill="#FFFFFF"/>
+
+  <!-- Header -->
+  <rect x="20" y="16" width="1080" height="68" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="20" y="16" width="8" height="68" rx="4" fill="#1E40AF"/>
+  <text x="44" y="46" class="sans title">Arsitektur Berlapis &amp; Topologi Jaringan Virtual Web Server</text>
+  <text x="44" y="70" class="sans sub">Mesin Host Linux Mint 22.3  |  Oracle VirtualBox 7.1.18 (NAT)  |  Guest Ubuntu Server 24.04.5 LTS</text>
+
+  <!-- ========================================================= -->
+  <!-- COLUMN 1: HOST (LINUX MINT)                               -->
+  <!-- ========================================================= -->
+  <rect x="20" y="102" width="268" height="584" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2" filter="url(#sh)"/>
+  <rect x="20" y="102" width="268" height="58" rx="12" fill="#1E40AF"/>
+  <rect x="20" y="146" width="268" height="14" fill="#1E40AF"/>
+  <text x="36" y="128" class="sans zh">1. MESIN HOST</text>
+  <text x="36" y="148" class="sans zsub">Linux Mint 22.3 (RAM 3,3 GiB)</text>
+
+  <!-- Host Web Client -->
+  <rect x="34" y="182" width="240" height="196" rx="10" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.8" filter="url(#sh)"/>
+  <rect x="34" y="182" width="240" height="34" rx="10" fill="#DBEAFE"/>
+  <rect x="34" y="204" width="240" height="12" fill="#DBEAFE"/>
+  <text x="48" y="205" class="sans ct" fill="#1E3A8A">Klien Web &amp; TLS</text>
+  <text x="48" y="240" class="sans cb">• Brave, curl 8.5.0</text>
+  <text x="48" y="264" class="sans cb">• OpenSSL s_client</text>
+  <rect x="46" y="280" width="218" height="44" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="55" y="298" class="sans" font-size="11.5" font-weight="700" fill="#475569">/etc/hosts Host:</text>
+  <text x="55" y="316" class="mono" font-size="10.2" font-weight="700" fill="#0F172A">127.0.0.1 webserver-project.test</text>
+  <text x="48" y="346" class="mono" font-size="12" font-weight="700" fill="#B45309">HTTP  : 127.0.0.1:8080</text>
+  <text x="48" y="366" class="mono" font-size="12" font-weight="700" fill="#047857">HTTPS : 127.0.0.1:8443</text>
+
+  <!-- Host SSH Client -->
+  <rect x="34" y="408" width="240" height="142" rx="10" fill="#FFFFFF" stroke="#F43F5E" stroke-width="1.8" filter="url(#sh)"/>
+  <rect x="34" y="408" width="240" height="34" rx="10" fill="#FFE4E6"/>
+  <rect x="34" y="430" width="240" height="12" fill="#FFE4E6"/>
+  <text x="48" y="431" class="sans ct" fill="#9F1239">Klien Admin (SSH)</text>
+  <text x="48" y="466" class="sans cb">• Terminal Host (zsh)</text>
+  <text x="48" y="490" class="sans cb">• Kunci Publik (cahya)</text>
+  <text x="48" y="516" class="mono" font-size="12.5" font-weight="700" fill="#BE123C">Port Host: 2222</text>
+  <text x="48" y="537" class="sans" font-size="11.5" font-weight="700" fill="#881337">(Host IP binding kosong)</text>
+
+  <!-- Host Disk Pill -->
+  <rect x="34" y="576" width="240" height="92" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.4"/>
+  <text x="48" y="600" class="sans" font-size="13.5" font-weight="700" fill="#1E3A8A">Penyimpanan Host</text>
+  <text x="48" y="623" class="sans" font-size="12.5" fill="#334155">SSD WDC PC SN530 (238,5 GiB)</text>
+  <text x="48" y="644" class="sans" font-size="12.5" fill="#334155">EFI 512 MB | Root / 234G (18%)</text>
+
+  <!-- ========================================================= -->
+  <!-- COLUMN 2: VIRTUALBOX NAT PORT FORWARDING                  -->
+  <!-- ========================================================= -->
+  <rect x="322" y="102" width="240" height="584" rx="12" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2" filter="url(#sh)"/>
+  <rect x="322" y="102" width="240" height="58" rx="12" fill="#3730A3"/>
+  <rect x="322" y="146" width="240" height="14" fill="#3730A3"/>
+  <text x="338" y="128" class="sans zh">2. VIRTUALBOX NAT</text>
+  <text x="338" y="148" class="sans zsub">Gateway NAT: 10.0.2.2</text>
+
+  <!-- Rule 1: HTTP -->
+  <rect x="336" y="196" width="212" height="78" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="2" filter="url(#sh)"/>
+  <text x="350" y="220" class="sans ct" fill="#92400E">NAT HTTP (TCP)</text>
+  <text x="350" y="244" class="mono" font-size="13" font-weight="700" fill="#78350F">127.0.0.1:8080</text>
+  <text x="350" y="264" class="mono" font-size="13" font-weight="700" fill="#B45309">→ Guest Port 80</text>
+
+  <!-- Rule 2: HTTPS -->
+  <rect x="336" y="296" width="212" height="78" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="2" filter="url(#sh)"/>
+  <text x="350" y="320" class="sans ct" fill="#065F46">NAT HTTPS (TCP)</text>
+  <text x="350" y="344" class="mono" font-size="13" font-weight="700" fill="#064E3B">127.0.0.1:8443</text>
+  <text x="350" y="364" class="mono" font-size="13" font-weight="700" fill="#059669">→ Guest Port 443</text>
+
+  <!-- Rule 3: SSH -->
+  <rect x="336" y="424" width="212" height="94" rx="10" fill="#FFF1F2" stroke="#E11D48" stroke-width="2" filter="url(#sh)"/>
+  <text x="350" y="448" class="sans ct" fill="#9F1239">NAT SSH (TCP)</text>
+  <text x="350" y="472" class="mono" font-size="13" font-weight="700" fill="#881337">Host :2222 (kosong)</text>
+  <text x="350" y="494" class="mono" font-size="13" font-weight="700" fill="#BE123C">→ Guest Port 22</text>
+
+  <!-- VM Resources & VDI -->
+  <rect x="336" y="550" width="212" height="118" rx="10" fill="#FFFFFF" stroke="#818CF8" stroke-width="1.5"/>
+  <text x="350" y="574" class="sans" font-size="13.5" font-weight="700" fill="#312E81">Sumber Daya VM</text>
+  <text x="350" y="598" class="sans" font-size="12.5" fill="#1E293B">• 2 vCPU | RAM 1536 MB</text>
+  <text x="350" y="619" class="sans" font-size="12.5" fill="#1E293B">• VDI 25 GB (aktual 6,56 GB)</text>
+  <text x="350" y="640" class="sans" font-size="12.5" fill="#1E293B">• Enkripsi: disabled</text>
+  <text x="350" y="658" class="sans" font-size="11.5" fill="#475569">• 3 differencing snapshot</text>
+
+  <!-- ========================================================= -->
+  <!-- COLUMN 3: GUEST VM (UBUNTU SERVER 24.04.5 LTS)            -->
+  <!-- ========================================================= -->
+  <rect x="596" y="102" width="504" height="584" rx="12" fill="#F8FAFC" stroke="#0F172A" stroke-width="2" filter="url(#sh)"/>
+  <rect x="596" y="102" width="504" height="58" rx="12" fill="#0F172A"/>
+  <rect x="596" y="146" width="504" height="14" fill="#0F172A"/>
+  <text x="614" y="128" class="sans zh">3. GUEST VM: Ubuntu-Server-Web (IP: 10.0.2.15/24)</text>
+  <text x="614" y="148" class="sans" font-size="11.5" fill="#E2E8F0">Ubuntu Server 24.04.5 LTS (x86-64) | Disk 25 GB | LVM 23 GB | Root 12 GB</text>
+
+  <!-- LAYER 3: PERIMETER & OS -->
+  <rect x="612" y="174" width="472" height="154" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.8"/>
+  <rect x="624" y="182" width="236" height="24" rx="12" fill="#0F766E"/>
+  <text x="636" y="198" class="sans badge">LAPISAN 3: PERIMETER &amp; OS</text>
+
+  <rect x="624" y="214" width="218" height="102" rx="8" fill="#FFFFFF" stroke="#14B8A6" stroke-width="1.5" filter="url(#sh)"/>
+  <text x="636" y="236" class="sans ct" fill="#115E59">UFW 0.36.2 (Active)</text>
+  <text x="636" y="258" class="sans cb">• Default deny incoming</text>
+  <text x="636" y="279" class="mono" font-size="12" font-weight="700" fill="#0F766E">Allow 80, 443 (v4/v6)</text>
+  <text x="636" y="300" class="mono" font-size="12" font-weight="700" fill="#BE123C">Allow 22: 10.0.2.2</text>
+
+  <rect x="854" y="214" width="218" height="102" rx="8" fill="#FFFFFF" stroke="#F43F5E" stroke-width="1.5" filter="url(#sh)"/>
+  <text x="866" y="236" class="sans ct" fill="#9F1239">OpenSSH &amp; Fail2ban</text>
+  <text x="866" y="258" class="sans cb">• SSH :22 (Pubkey only)</text>
+  <text x="866" y="279" class="sans cb">• AllowUsers: cahya</text>
+  <text x="866" y="300" class="sans cb">• Jail: sshd, apache-auth</text>
+
+  <!-- LAYER 4: WEB SERVER & PHP -->
+  <rect x="612" y="356" width="472" height="154" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+  <rect x="624" y="364" width="200" height="24" rx="12" fill="#B45309"/>
+  <text x="634" y="380" class="sans" font-size="11.8" font-weight="700" fill="#FFFFFF">LAPISAN 4: WEB &amp; APLIKASI</text>
+
+  <rect x="624" y="396" width="218" height="102" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5" filter="url(#sh)"/>
+  <text x="636" y="418" class="sans ct" fill="#92400E">Apache 2.4.58</text>
+  <text x="636" y="440" class="sans cb">• :80 → 301 ke HTTPS</text>
+  <text x="636" y="461" class="sans cb">• :443 → TLS 1.3 + Headers</text>
+  <text x="636" y="482" class="sans cb">• Cookie __Host-PHPSESSID</text>
+
+  <rect x="854" y="396" width="218" height="102" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5" filter="url(#sh)"/>
+  <text x="866" y="418" class="sans ct" fill="#92400E">PHP 8.3.6 (mod_php)</text>
+  <text x="866" y="440" class="sans cb">• Root: .../public (7 PHP)</text>
+  <text x="866" y="461" class="sans cb">• 99-hardening.ini (644)</text>
+  <text x="866" y="482" class="sans cb">• Izin: cahya:www-data</text>
+
+  <!-- LAYER 5: DATABASE -->
+  <rect x="612" y="538" width="472" height="134" rx="10" fill="#FAF5FF" stroke="#7C3AED" stroke-width="1.8"/>
+  <rect x="624" y="546" width="256" height="24" rx="12" fill="#6D28D9"/>
+  <text x="636" y="562" class="sans badge">LAPISAN 5: BASIS DATA (LOKAL)</text>
+
+  <rect x="624" y="578" width="448" height="82" rx="8" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.6" filter="url(#sh)"/>
+  <text x="636" y="601" class="sans" font-size="14" font-weight="700" fill="#5B21B6">MariaDB 10.11.14  |  127.0.0.1:3306 (Loopback Only)</text>
+  <text x="636" y="624" class="sans" font-size="11.8" fill="#1E293B">• DB: webserver_db (users, audit_logs, rate_limits) | 60-hardening</text>
+  <text x="636" y="646" class="sans" font-size="11.8" fill="#1E293B">• Akun: webapp@localhost (USAGE | audit_logs: SELECT &amp; INSERT)</text>
+
+  <!-- ========================================================= -->
+  <!-- ARROWS                                                    -->
+  <!-- ========================================================= -->
+  <!-- Host -> NAT -->
+  <line x1="274" y1="235" x2="332" y2="235" stroke="#D97706" stroke-width="3" marker-end="url(#a-amber)"/>
+  <line x1="274" y1="335" x2="332" y2="335" stroke="#059669" stroke-width="3" marker-end="url(#a-green)"/>
+  <line x1="274" y1="471" x2="332" y2="471" stroke="#E11D48" stroke-width="3" marker-end="url(#a-rose)"/>
+
+  <!-- NAT -> UFW -->
+  <line x1="548" y1="235" x2="620" y2="235" stroke="#D97706" stroke-width="3" marker-end="url(#a-amber)"/>
+  <path d="M 548 335 L 574 335 L 574 265 L 620 265" fill="none" stroke="#059669" stroke-width="3" marker-end="url(#a-green)"/>
+  <path d="M 548 471 L 584 471 L 584 295 L 620 295" fill="none" stroke="#E11D48" stroke-width="3" marker-end="url(#a-rose)"/>
+
+  <!-- UFW -> OpenSSH -->
+  <line x1="842" y1="265" x2="851" y2="265" stroke="#E11D48" stroke-width="2.5" marker-end="url(#a-rose)"/>
+
+  <!-- UFW -> Apache (cleanly right of Layer 4 badge x=624..860 -> arrow at x=874? Wait Apache ends at x=842! Put badge width 200 (624..824) and arrow at x=834!) -->
+  <line x1="836" y1="316" x2="836" y2="392" stroke="#059669" stroke-width="3" marker-end="url(#a-green)"/>
+  <rect x="844" y="330" width="166" height="22" rx="5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.2"/>
+  <text x="852" y="346" class="mono" font-size="11.5" font-weight="700" fill="#065F46">HTTP :80 &amp; HTTPS :443</text>
+
+  <!-- Apache -> PHP -->
+  <line x1="842" y1="447" x2="851" y2="447" stroke="#D97706" stroke-width="2.5" marker-end="url(#a-amber)"/>
+
+  <!-- PHP -> MariaDB -->
+  <line x1="963" y1="498" x2="963" y2="574" stroke="#7C3AED" stroke-width="3" marker-end="url(#a-purple)"/>
+  <rect x="971" y="514" width="108" height="22" rx="5" fill="#F3E8FF" stroke="#8B5CF6" stroke-width="1.2"/>
+  <text x="979" y="530" class="mono" font-size="11.5" font-weight="700" fill="#5B21B6">127.0.0.1:3306</text>
+
+  <!-- ========================================================= -->
+  <!-- LEGEND                                                    -->
+  <!-- ========================================================= -->
+  <rect x="20" y="700" width="1080" height="44" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="38" y="727" class="sans leg">Legenda:</text>
+
+  <line x1="120" y1="722" x2="158" y2="722" stroke="#D97706" stroke-width="3.2" marker-end="url(#a-amber)"/>
+  <text x="168" y="727" class="sans leg" fill="#92400E">HTTP (8080→80, 301)</text>
+
+  <line x1="348" y1="722" x2="386" y2="722" stroke="#059669" stroke-width="3.2" marker-end="url(#a-green)"/>
+  <text x="396" y="727" class="sans leg" fill="#065F46">HTTPS / TLS 1.3 (8443→443)</text>
+
+  <line x1="618" y1="722" x2="656" y2="722" stroke="#E11D48" stroke-width="3.2" marker-end="url(#a-rose)"/>
+  <text x="666" y="727" class="sans leg" fill="#9F1239">SSH Admin (2222→22)</text>
+
+  <line x1="850" y1="722" x2="888" y2="722" stroke="#7C3AED" stroke-width="3.2" marker-end="url(#a-purple)"/>
+  <text x="898" y="727" class="sans leg" fill="#5B21B6">SQL Loopback (3306)</text>
+</svg>
