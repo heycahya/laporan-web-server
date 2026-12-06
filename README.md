@@ -6,11 +6,11 @@ Kerangka dokumentasi, riset literatur ilmiah, inventaris bukti teknis, dan penyu
 
 ## Status Proyek Saat Ini
 
-- **Tahap Aktif:** **Draf Final Lengkap Tanpa Placeholder (`DEC-018`) — Logo Resmi UBSI (`evidence/assets/logo-ubsi.png`), 15 Screenshot Primer (`evidence/screenshots/`), 2 Diagram Rancangan (`evidence/diagrams/`), dan `Daftar Gambar` Terintegrasi Penuh; Siap Ekspor `.docx` & Commit/Push**
+- **Tahap Aktif:** **Final Sederhana, Bebas Redundansi, & Tanpa Lampiran (`DEC-021`) — 6 Tabel Inti + 14 Gambar/Diagram, Bahasa Mudah Dipahami, Cover Tanpa Tabel (`Opsi C1`), Berakhir Bersih di Daftar Pustaka, dan Tersinkron ke Google Doc (`LAPORAN SISTEM OPERASI`)**
 - **Standar Sitasi:** APA 7th Edition *(kompatibel Mendeley; 4/4 referensi tersinkron 100% dan diverifikasi langsung terhadap PDF asli)*
 - **Status Konteks Teknis:** **`15` berkas *screenshot* primer tersanitasi tersimpan pada `evidence/screenshots/` (`EV-018`–`EV-032`, status `Terverifikasi`)**, **`2` diagram rancangan (`evidence/diagrams/` untuk `Gambar 2.1`–`2.2`)**, serta **logo resmi transparan UBSI (`evidence/assets/logo-ubsi.png`)**, melengkapi catatan pemeriksaan terminal `EV-001`–`EV-017` (`Catatan verifikasi melalui percakapan`); seluruh pengujian aktif yang belum dijalankan tetap ditandai eksplisit sebagai belum dibuktikan
 - **Riset Jurnal (`journal/`):** **4 jurnal *peer-reviewed* *Open Access* (`REF-001` s.d. `REF-004`)** telah diunduh (`journal/pdf/`), dibuatkan metadata `.bib` (`journal/metadata/`), dan diulas (`journal/literature-review.md`)
-- **Penulisan Draf Laporan (`drafts/laporan.md`):** **Draf Final Lengkap (`DEC-018`, `0` *placeholder*)** — mencakup seluruh struktur terkunci (`Bagian Depan` termasuk `Daftar Gambar` dan logo resmi UBSI, `1.1`–`1.5.3`, `2.1`–`2.5`, `3.1`–`3.2`, `Daftar Pustaka`, dan `Lampiran`), dilengkapi 14 tabel, seluruh 15 gambar tertaut (`Gambar 1.1`–`1.3` & `2.1`–`2.12`), serta lolos audit `DEC-009` dan `DEC-010`
+- **Penulisan Draf Laporan (`drafts/laporan.md`):** **Final Sederhana Tanpa Lampiran (`DEC-021`, `0` *placeholder*, `0` referensi internal `EV-xxx`)** — mencakup seluruh struktur terkunci (`Bagian Depan` Cover tanpa tabel + `Daftar Gambar`, `1.1`–`1.5.3`, `2.1`–`2.5`, `3.1`–`3.2`, dan `Daftar Pustaka`), dilengkapi tepat **6 tabel inti** (`Tabel 1.1` & `2.1`–`2.5`), **14 gambar tertaut** (`Gambar 1.1`–`1.3` & `2.1`–`2.11`), serta lolos audit `DEC-009` dan `DEC-010`
 
 ---
 
@@ -74,11 +74,11 @@ Kerangka dokumentasi, riset literatur ilmiah, inventaris bukti teknis, dan penyu
 
 | Bagian | Cakupan | Status |
 | :--- | :--- | :---: |
-| Persiapan Kerangka & Aturan `.md` | 4 pilar direktori, pedoman `.agent/` (`DEC-001`–`DEC-018`) | Selesai |
+| Persiapan Kerangka & Aturan `.md` | 4 pilar direktori, pedoman `.agent/` (`DEC-001`–`DEC-021`) | Selesai |
 | Inventarisasi Bukti Teknis | `docs/03-inventaris-bukti.md` (`EV-001`–`EV-017` percakapan + `15` screenshot `EV-018`–`EV-032` di `evidence/screenshots/` + `2` diagram + logo UBSI) | Selesai (`Terverifikasi` visual) |
 | Riset Jurnal & Metadata Mendeley | `journal/` (`REF-001` s.d. `REF-004`: PDF, `.bib`, APA 7th, & ulasan) | Selesai |
-| **BAGIAN DEPAN** | Cover (Logo UBSI), Kata Pengantar (Desember 2026), Daftar Isi, Daftar Gambar | Selesai (Diperbarui `DEC-018`) |
-| **BAB I PENDAHULUAN** | `1.1` – `1.5.3` | Selesai (Diperbarui `DEC-018`) |
-| **BAB II PEMBAHASAN** | `2.1` – `2.5` *(2.5 ringkas)* | Selesai (Diperbarui `DEC-017`) |
-| **BAB III PENUTUP** | `3.1` – `3.2` | Selesai (Diperbarui `DEC-018`) |
-| **BAGIAN AKHIR** | Daftar Pustaka & Lampiran (`A`–`C`) | Selesai (Diperbarui `DEC-018`) |
+| **BAGIAN DEPAN** | Cover (Logo UBSI, tanpa tabel nama), Kata Pengantar (Desember 2026), Daftar Isi, Daftar Gambar (`14` gambar) | Selesai (Diperbarui `DEC-021`) |
+| **BAB I PENDAHULUAN** | `1.1` – `1.5.3` (`1` tabel + `3` gambar) | Selesai (Disederhanakan `DEC-020`) |
+| **BAB II PEMBAHASAN** | `2.1` – `2.5` (`5` tabel + `11` gambar/diagram) | Selesai (Diperbarui `DEC-021`) |
+| **BAB III PENUTUP** | `3.1` – `3.2` | Selesai (Disederhanakan `DEC-020`) |
+| **BAGIAN AKHIR** | Daftar Pustaka (APA 7th; Lampiran dihapus sesuai `DEC-021`) | Selesai (Diperbarui `DEC-021`) |

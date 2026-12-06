@@ -60,8 +60,7 @@
 
 ### BAGIAN AKHIR
 
-- Daftar Pustaka
-- Lampiran
+- Daftar Pustaka *(Lampiran dihapus atas persetujuan pengguna pada `DEC-021` mengikuti ketiga laporan referensi UBSI)*
 
 ---
 
@@ -80,4 +79,4 @@ Untuk mencegah pengulangan pembahasan pada topik yang sama (seperti Apache, Linu
 | **2.4 Implementasi Keamanan Server** | Realisasi teknis kontrol keamanan berlapis: akun/hak akses, SSH, UFW, Fail2ban, HTTPS/security headers, serta keamanan aplikasi & database. | Mengulang proses instalasi dasar LAMP (`2.3`) atau hasil pengujian ringkas (`2.5`). |
 | **2.5 Pengujian & Evaluasi** | **Ringkas dan langsung ke inti:** verifikasi pokok fungsi web/HTTP-HTTPS dan kontrol keamanan utama, ditambah evaluasi singkat sumber daya serta catatan kendala nyata seperlunya. | Rincian skenario pengujian yang terlalu panjang/berlapis atau mengulang langkah konfigurasi dari `2.3`–`2.4`. |
 | **3.1 – 3.2 Penutup** | Sintesis jawaban atas Rumusan Masalah (`1.2`) berbasis temuan terverifikasi di BAB II, serta saran pengembangan yang berpijak pada keterbatasan nyata di `2.5`. | Mengulang paragraf latar belakang atau menyalin ulang daftar isi BAB II. |
-| **Daftar Pustaka & Lampiran** | Daftar sumber tersitasi (APA 7th, sinkron `journal/bibliography.md`) dan bukti penunjang non-inti (konfigurasi lengkap tersanitasi, log uji penuh, tangkapan layar tambahan). | Sumber yang tidak disitasi di teks, atau data sensitif yang belum disanitasi. |
+| **Daftar Pustaka** | Daftar sumber tersitasi (APA 7th, sinkron `journal/bibliography.md`). *(Lampiran dihapus sesuai `DEC-021`.)* | Sumber yang tidak disitasi di teks. |
